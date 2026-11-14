@@ -1,0 +1,128 @@
+{
+    "spider": "https://xiuxiu-pro-new.meitudata.com/posters/8cc3c376daf1d4beeebb46012ca676a4.jpg;md5;6d10a60af6c0976836933c5f3cf9e8a7",
+    "wallpaper": "https://动态壁纸.饭.eu.org/",
+    "sites": [
+        {
+            "key": "豆瓣丨http://www.饭太硬.cc/tv",
+            "name": "🌸豆瓣丨热播🎀影视剧集🎀展示页🐦",
+            "type": 3,
+            "api": "csp_DouDouGuard",
+            "indexs": 1,
+            "searchable": 0,
+            "quickSearch": 0,
+            "changeable": 0
+        },
+        {
+            "key": "玩偶哥哥丨http://www.饭太硬.cc/tv",
+            "name": "👽『💯』",
+            "type": 3,
+            "api": "csp_WoGGGuard",
+            "timeout": 30,
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1,
+            "ext": {
+                "Cloud-drive": "tvfan/Cloud-drive.txt"
+            }
+        },
+        {
+            "key": "瓜子丨http://www.饭太硬.cc/tv",
+            "name": "🍉『💯』",
+            "type": 3,
+            "api": "csp_AppgzGuard",
+            "timeout": 15,
+            "playerType": "2",
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1
+        },
+        {
+            "key": "文采丨http://www.饭太硬.cc/tv",
+            "name": "💮",
+            "type": 3,
+            "api": "csp_JpysGuard",
+            "timeout": 10,
+            "playerType": 2,
+            "searchable": 1,
+            "quickSearch": 1,
+            "changeable": 1
+        },
+        {
+            "key": "韩剧秒播丨http://tvbox.王二小放牛娃.top",
+            "name": "🇰🇷",
+            "type": 3,
+            "api": "csp_WexhanxiaoquanGuard",
+            "searchable": 1,
+            "changeable": 1,
+            "jar": "http://oss4liview.moji.com/thd_file/2026/10/05/4ef0c536f599d55d11bc5815ab160a2f.jpg"
+        },
+        {
+            "key": "爱看丨http://tvbox.王二小放牛娃.top",
+            "name": "🤖『多线』",
+            "type": 3,
+            "api": "csp_WexikanbotGuard",
+            "searchable": 1,
+            "changeable": 1,
+            "jar": "http://oss4liview.moji.com/thd_file/2026/10/05/4ef0c536f599d55d11bc5815ab160a2f.jpg"
+        },
+        {
+            "key": "荐片丨http://我不是.摸鱼儿.cc",
+            "name": "🎬",
+            "type": 3,
+            "api": "csp_Jianpian",
+            "searchable": 1,
+            "filterable": 1,
+            "jar": "https://qiniu.gongxueyun.com/upload/1642674/2026-11-03/leave/862321224_2_1793729323718.jar"
+        },
+        {
+            "key": "等风丨http://我不是.摸鱼儿.cc",
+            "name": "🌪️『💯』",
+            "type": 3,
+            "api": "csp_DengFeng",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "ARRavWPOi7W2Usqhe54R+NW2sQ6CCBOYajU9bIz/WVyF75mrlP6UsAbts+o//eKOpDWbngYFUGIJGTa56hr3Hk0=",
+            "jar": "https://qiniu.gongxueyun.com/upload/1642674/2026-11-03/leave/862321224_2_1793729323718.jar"
+        },
+        {
+            "key": "上头丨http://我不是.摸鱼儿.cc",
+            "name": "🐼",
+            "type": 3,
+            "api": "csp_ShangTou",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "ext": "Ab723PUSGcnjpXT6567J5El7ZP+7lqBKJnQzkeqdAaVU29VedG35Y36vvAZWXOyL7tUL38RB0IWmvwZj4wWtuwyEOmAg2Nbpi1z46QBiBTmY",
+            "jar": "https://qiniu.gongxueyun.com/upload/1642674/2026-11-03/leave/862321224_2_1793729323718.jar"
+        },
+        {
+            "key": "金牌丨https://9877.kstore.space/sun.json",
+            "name": "🏅",
+            "type": 3,
+            "api": "csp_Jpys",
+            "ext": "https://y2s52n7.com,https://m.hkybqufgh.com,https://m.sizhengxt.com,https://m.9zhoukj.com,https://m.sizhengxt.com,https://m.jiabaide.cn",
+            "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261107/TsJb/0X0/11072142.png"
+        },
+        {
+            "key": "电影港丨https://9877.kstore.space/sun.json",
+            "name": "🚢",
+            "type": 3,
+            "api": "csp_DianYingG",
+            "searchable": 1,
+            "quickSearch": 1,
+            "filterable": 1,
+            "jar": "https://aly2.tuchuangyun.top/autoupload/g1b6f/20261107/TsJb/0X0/11072142.png"
+        }
+    ],
+    "lives": [
+        {
+            "name": "Xiang的TV节目",
+            "type": 0,
+            "url": "https://gh-proxy.com/https://raw.githubusercontent.com/zxiang123/ysc/refs/heads/main/2.m3u",
+            "playerType": 2,
+            "epg": "http://epg.51zmt.top:8000/api/diyp/?ch={name}&date={date}",
+            "logo": "https://11.112114.xyz/logo/{name}.png"
+        }
+    ]
+}
