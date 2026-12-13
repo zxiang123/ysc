@@ -20,13 +20,13 @@ CCTV-15音乐,http://gslbserv.itv.cmvideo.cn:80/1.m3u8?channel-id=bestzb&Content
 北京卫视,http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001500/index.m3u8#http://iptvrr.sh.chinamobile.com:6060/cms001/ch00000090990000001029/index.m3u8
 
 其  它,#genre#
-凤凰中文,http://218.104.239.114:9901/tsfile/live/1013_1.m3u8?key=txiptv
-凤凰资讯,http://218.104.239.114:9901/tsfile/live/1012_1.m3u8?key=txiptv
-李子柒,https://cdn.ttvb.eu.org/huya/21969336
-JJ斗地主赛事,https://cdn.ttvb.eu.org/bilibili/22021983
-反恐精英赛事,https://cdn.ttvb.eu.org/huya/483917
-和平精英赛事,https://cdn.ttvb.eu.org/huya/660006
-王者荣耀赛事,https://cdn.ttvb.eu.org/douyu/1863767#https://cdn.ttvb.eu.org/douyu/1984839
+凤凰中文,http://175.0.66.185:4022/udp/239.76.253.135:9000
+凤凰资讯,http://175.0.66.185:4022/udp/239.76.246.135:1234
+李子柒,https://live.yang-1989.eu.org/huya/21969336
+JJ斗地主赛事,https://live.yang-1989.eu.org/douyu/488743#https://live.yang-1989.eu.org/yy/787942#https://live.yang-1989.eu.org/bilibili/22021983#https://live.yang-1989.eu.org/huya/152698
+反恐精英赛事,https://live.yang-1989.eu.org/huya/483917#https://live.yang-1989.eu.org/bilibili/1883358196#https://live.yang-1989.eu.org/douyin/784453168243
+和平精英赛事,https://live.yang-1989.eu.org/huya/660006#https://live.yang-1989.eu.org/douyu/999
+王者荣耀赛事,https://live.yang-1989.eu.org/douyu/1863767#https://live.yang-1989.eu.org/bilibili/21654762#https://live.yang-1989.eu.org/huya/660164#https://live.yang-1989.eu.org/huya/660002
 
 监  控,#genre#
 外滩,https://tftp1go3nhqbtfa3d1mtugessa4mscwszqh3qppizg5m8f3ts65e.100ycdn.com/live-ws.kksmg.com/live/sdi4/playlist.m3u8?wsSession=e18328672261b2e3fcadcc17-177204266364389&wsIPSercert=832abf7ce82ccc02b32b56b105f24835&wsBindIP=2&wsserid=1168276898037564649
